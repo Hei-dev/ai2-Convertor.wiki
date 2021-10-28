@@ -1,14 +1,16 @@
 # Make new or edit existing HTML conversion
 
-The convertor converts the value by checking for matching result in [convertDict.js](https://github.com/Hei-dev/ai2-Convertor/blob/main/convertDict.js).<br />
+The convertor converts the value by checking for matching result in [convertDict.js](https://github.com/Hei-dev/ai2-Convertor/blob/main/convertDict.js).\
 Values can be added or edited to make the convertor convert different values.
 
 ## Format
-`Tag <br />
--AI2name : HTMLname`
+```
+Tag
+-AI2name : HTMLname
+```
 
 ### Param
-`AI2name`: the internal element name referenced by AI2<br />
+`AI2name`: the internal element name referenced by AI2\
 `HTMLname`: the corresponding HTML element value. Note that the `<>` is not needed.
 
 ### For example,
