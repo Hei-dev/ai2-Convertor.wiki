@@ -16,6 +16,4 @@ Values can be added or edited to make the convertor convert different values.
 `HTMLname`: the corresponding HTML element value. Note that the `=` is NEEDED.
 
 ### For example,
-Text Box name in AI2: `TextBox`<br />
-Text Box element in HTML: `<input type='text'>`<br />
-The sample JSON code: `"TextBox":"input type'text'"`
+WIP
