@@ -13,7 +13,7 @@ Values can be added or edited to make the convertor convert different values.
 
 ### Param
 `AI2name`: the internal element name referenced by AI2\
-`HTMLname`: the corresponding HTML element value. Note that the `=` is not needed.
+`HTMLname`: the corresponding HTML element value. Note that the `=` is NEEDED.
 
 ### For example,
 Text Box name in AI2: `TextBox`<br />
