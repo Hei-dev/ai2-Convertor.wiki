@@ -4,7 +4,7 @@ The convertor converts the value by checking for matching result in [convertDict
 Values can be added or edited to make the convertor convert different values.
 
 ## Format
-```[JSON]
+```JSON
 Tag
 "___AI2name___" : 
   "id" : "***HTMLname***",
