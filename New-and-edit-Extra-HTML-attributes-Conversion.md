@@ -5,7 +5,8 @@ Values can be added or edited to make the convertor convert different values.
 
 ## Format
 ```JSON
-"___AI2nam[HTMLname]" : {
+"___AI2name" : {
+  "id" : "[HTMLname]"
   "value" : "[Default value]"
 }
 ```
